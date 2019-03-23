@@ -10,10 +10,10 @@ https://one-night-game-jam.github.io/great-kanpai/
 
 ### 左右移動
 
-- 1P A, D キー
-- 2P ←, → キー
+- 1P(左) A, D キー
+- 2P(右) ←, → キー
 
 ### ジャンプ
 
-- 1P W キー
-- 2P ↑ キー
+- 1P(左) W キー
+- 2P(右) ↑ キー
