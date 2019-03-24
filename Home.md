@@ -4,7 +4,9 @@ https://one-night-game-jam.github.io/great-kanpai/
 
 ## 概要
 
-『大乾杯 THE GREAT KANPAI』 は、乾杯シミュレーターです。
+**『大乾杯 THE GREAT KANPAI』 は、乾杯シミュレーターです。**
+- たくさん乾杯してめでたくなろう！
+- 落下すると拍手喝采が起きるぞ！
 
 ## 操作方法
 
